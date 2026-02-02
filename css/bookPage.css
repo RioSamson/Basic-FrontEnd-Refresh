@@ -1,0 +1,87 @@
+aside{
+    margin-top: 40px;
+}
+
+hgroup {
+    margin-bottom: 0;
+}
+
+/* IMAGE */
+.book-container {
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 0 15px #A9A9A9;
+}
+
+img {
+    height: 100%;
+}
+
+.book-container figure {
+    margin: 0;
+}
+
+/* OVERVIEW */
+article {
+    background-color: #efefef;
+    margin: 0;
+}
+
+article h2 {
+    margin: 0;
+    padding: 0;
+}
+
+#book-overview {
+    padding: 30px 20px 30px 20px;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    margin: 20px 0px 20px 0px;
+}
+
+tr {
+    border-bottom: 1px dotted #b7b7b7;
+}
+
+th, td{
+    padding: 10px 50px 10px 0;
+}
+
+/* Buttons */
+
+a {
+    text-decoration: none;
+    box-shadow: 0 0 1px #878787;
+    border-radius: 20px;
+    padding: 10px;
+    color: black;
+    background-color: #ffffff;
+    transition: box-shadow 500ms ease;
+}
+
+a:hover {
+    box-shadow: 0 0 10px #676767;
+}
+
+/* GRID */
+.grid {
+    margin: 0 0 20px 0;
+}
+
+.grid-cell {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.container-fluid {
+    padding-left: 0;
+    padding-right: 0;
+}
+
+/* REDUCED MOTION */
+@media (prefers-reduced-motion: reduce) {
+    a {transition: none;}
+}
